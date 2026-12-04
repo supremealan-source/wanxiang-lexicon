@@ -1,0 +1,13 @@
+interface:
+  display_name: 万象辞 · 生日雅词卡
+  short_description: 先收本次生日，再排干支、配三字雅词，把有典故的中式画卡送给自己或朋友
+  default_prompt: 请用 $wanxiang-lexicon 为我做一张生日雅词卡。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
